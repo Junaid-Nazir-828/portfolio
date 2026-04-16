@@ -1,0 +1,143 @@
+.inner {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  padding: 52px 48px 48px;
+}
+
+.heading {
+  margin-bottom: 36px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  color: var(--white);
+  font-family: var(--font-body), 'Barlow', sans-serif;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+  width: 100%;
+  resize: vertical;
+}
+
+.input::placeholder {
+  color: var(--gray2);
+}
+
+.input:focus {
+  border-color: var(--orange);
+}
+
+.input option {
+  background: var(--bg3);
+}
+
+/* hide default select arrow */
+select.input {
+  appearance: none;
+  cursor: pointer;
+}
+
+.selectWrap {
+  position: relative;
+}
+
+.selectArrow {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gray2);
+  font-size: 12px;
+  pointer-events: none;
+}
+
+.btn {
+  align-self: flex-start;
+  margin-top: 8px;
+  background: var(--orange);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 52px;
+  font-family: var(--font-body), 'Barlow', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.btn:hover:not(:disabled) {
+  background: #e03e00;
+  transform: translateY(-1px);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.success {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 24px;
+  background: rgba(255, 72, 0, 0.08);
+  border: 1px solid rgba(255, 72, 0, 0.2);
+  border-radius: 12px;
+  color: var(--white);
+  font-size: 15px;
+}
+
+.successIcon {
+  width: 36px;
+  height: 36px;
+  background: var(--orange);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .inner {
+    padding: 32px 22px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+  }
+}

@@ -1,0 +1,17 @@
+.footer {
+  text-align: center;
+  padding: 28px 24px;
+  font-size: 12px;
+  color: var(--gray2);
+  border-top: 1px solid var(--border);
+}
+
+.link {
+  color: var(--orange);
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.link:hover {
+  opacity: 0.75;
+}
